@@ -1,11 +1,11 @@
-name: RDP
+name: NISHAN
 
 on:
   workflow_dispatch:
 
 env:
   RDP_USER: "RDP"
-  RDP_PASSWORD: "YourSecurePassword123!"  # Change this to your preferred password
+  RDP_PASSWORD: "Nishandeep!"  # Change this to your preferred password
   TAILSCALE_HOSTNAME: "github-rdp-runner"
 
 jobs:
